@@ -1,2 +1,0 @@
-# ankana-portfolio
-
